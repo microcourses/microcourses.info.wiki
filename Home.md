@@ -49,10 +49,9 @@
 
 ## Microcourses
 
-* [ATM](ATM)
-* [Git Team Workflow](GitTeamWorkflow)
-* [Coins](Coins)
-* [Test](Test)
+* [[ATM|ATM]]
+* [[Git Team Workflow|GitTeamWorkflow]]
+* [[Coins|Coins]]
 * Terminal colours (conditionals, loops)
 * Roman numerals (problem solving, algorithms)
 * Coins (problem solving, algorithms, recursion)
