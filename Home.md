@@ -52,6 +52,7 @@
 * [ATM](ATM)
 * [Git Team Workflow](GitTeamWorkflow)
 * [Coins](Coins)
+* [Test](Test)
 * Terminal colours (conditionals, loops)
 * Roman numerals (problem solving, algorithms)
 * Coins (problem solving, algorithms, recursion)
