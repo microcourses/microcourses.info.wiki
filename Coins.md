@@ -1,7 +1,3 @@
-# Coins
-
-Yo yo yo.
-
 ```ruby
 
 #!/usr/bin/env ruby
