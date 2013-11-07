@@ -27,6 +27,59 @@ If you are a contributor:
 
 If it's impossible in one A4 page, maybe it should be broken up.
 
+So here is a template:
+
+
+```
++------------------------------------------------------------+
+|                                                            |
+| TITLE                                                      |
+|                                                            |
+| ABSTRACT / STATEMENT OF PROBLEM THIS SOLVES / CONTEXT      |
+|                                                            |
+| Duration: X hours                                          |
+| Tools: A, B, C                                             |
+|                                                            |
+| Explanation paragraph 1.                                   |
+| Explanation paragraph 1.                                   |
+|                                                            |
+|    +--------------------------------------------------+    |
+|    |                                                  |    |
+|    |  Cool diagram                                    |    |
+|    |                                                  |    |
+|    |                                                  |    |
+|    +--------------------------------------------------+    |
+|                                                            |
+| Explanation paragraph 2.                                   |
+| Explanation paragraph 2.                                   |
+|                                                            |
+| Exercise                                                   |
+|                                                            |
+|    +--------------------------------------------------+    |
+|    |                                                  |    |
+|    |  Exercise sample code                            |    |
+|    |                                                  |    |
+|    |                                                  |    |
+|    |                                                  |    |
+|    |                                                  |    |
+|    |                                                  |    |
+|    |                                                  |    |
+|    |                                                  |    |
+|    |                                                  |    |
+|    |                                                  |    |
+|    |                                                  |    |
+|    |                                                  |    |
+|    |                                                  |    |
+|    |                                                  |    |
+|    |                                                  |    |
+|    |                                                  |    |
+|    +--------------------------------------------------+    |
+|                                                            |
+| Extra Credit: ONE SENTENCE CHALLENGE FOR SMARTY PANTSES    |
+|                                                            |
++------------------------------------------------------------+
+```
+
 ### Topics
 
 * [[Procedural Programming|BasicProgramming]]
