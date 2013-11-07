@@ -109,7 +109,6 @@ Here is a one-page template:
   * Constants (why do they exist, what do they do)
   * Installing and finding gems
   * Making your own gem
-  * RVM (what is it, why use it?, best practices)
   * Rake 101 (writing tasks, listing tasks, debugging tasks)
 
 * Object-Oriented Programming
@@ -134,6 +133,12 @@ Here is a one-page template:
   * Self learning (Ruby Weekly, JS Weekly, RSS feeds, MOOCs, online courses, etc.)
   * Agile project management
   * Continuous Integration
+
+* Development environment
+  * Installing/managing Ruby (RVM, rbenv, chruby)
+  * Text editor alternatives
+  * Vagrant
+  * Nitrous
 
 * Tools
   * Command line
