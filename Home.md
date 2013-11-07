@@ -17,6 +17,17 @@ Try this wicked move if you don't like being online to work on this: `git clone 
 
 If you are a Ruby Australia kinda person, move this repo there and invite me to contribute to it. You know. If you want. - https://github.com/puyo/
 
+### Author Guidelines
+
+* One A4 page limit
+* Teach a single concept or topic
+* Title it with the concept or topic
+* I suggest roughly 25% diagrams, 25% explanations, 50% code for an exercise
+* Aim for the exercise to take 1-2 hours
+* List required tools at the top
+
+If it's impossible in one A4 page, maybe it should be broken up.
+
 ### Topics
 
 * [[Procedural Programming|BasicProgramming]]
