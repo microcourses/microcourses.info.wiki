@@ -77,7 +77,7 @@
 ### Microcourses
 
 * [[House|House]] (C, stdout, format strings, loops, terminal, colourz)
-* Roman numerals [[Ruby|RomanRb]] [[C|RomanC]] (problem solving, algorithms)
+* Roman numerals [[Ruby|RomanRb]] [[C|RomanC]] (numbers, strings, problem solving, algorithms)
 * [[ATM|AtmRb]] (numbers, functions)
 * [[Git Team Workflow|GitTeamWorkflow]]
 * [[Coins|Coins]] (numbers, functions, backtracking, sets/arrays, potentially recursion)
