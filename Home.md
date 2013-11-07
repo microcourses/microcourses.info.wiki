@@ -15,7 +15,7 @@ As a stretch goal, I'd like to get a few of these ready for RailsGirls in Nov so
 
 Try this wicked move if you don't like being online to work on this: `git clone git@github.com:puyo/microcourses.wiki`
 
-If you are a Ruby Australia kinda person, move this repo there and invite me to contribute to it. You know. If you want. - @puyo
+If you are a Ruby Australia kinda person, move this repo there and invite me to contribute to it. You know. If you want. - https://github.com/puyo/
 
 ### Topics
 
