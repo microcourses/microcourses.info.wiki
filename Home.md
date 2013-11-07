@@ -25,6 +25,7 @@ If you are a Ruby Australia kinda person, move this repo there and invite me to 
 * I suggest roughly 25% diagrams, 25% explanations, 50% code for an exercise
 * Aim for the exercise to take 1-2 hours
 * List required tools at the top
+* Don't feel the need to include the real answer - the focus is on concepts and methods, not answers
 
 If it's impossible in one A4 page, maybe it should be broken up.
 
