@@ -19,15 +19,13 @@ Variables are like boxes with labels on them and something inside. If you ask
 me "what's your favorite colour?" you make a box in your head labelled "Lucy's
 favorite colour." Once I tell you "purple" you can fill in that box.
 
-```
-What's your favorite colour? purple
-How tall are you? 165.5
-Are you Australian? No
-```
+* **What's your favorite colour?** purple
+* **How tall are you?** 165.5
+* **Are you Australian?** No
 
 Variables in code work the same way. For a computer we can write it like this:
 
-```
+```ruby
 fav_colour = 'purple'
 height = 165.5
 australian_citizen = false
@@ -46,26 +44,26 @@ computer will assume a normal word (like "height" above) that doesn't have
 quotes around it is a variable. To tell the computer a word is a word and not a
 variable, we put quotes around it.
 
-```
-Lucy = the concept of who I am
-makes it easier to reference a larger, more complex thing (like who I am!)
+Lucy is the concept of who I am.
+Using this name makes it easier to reference a larger, more complex thing (like who I am!).
 
+```ruby
 x = 2
 y = true
 z = 'hello'
-what's the value of _?
 ```
+What's the value of _?
 
 That's not great, since there's no easy way to remember what x means. Why x?
 Why not a? Or hrumph? Naming variables is an important part of programming. We
 try to name things so it's easy to understand what value they hold.
 
-```
+```ruby
 fav_colour = 'purple'
 male = false
 height = 165
-what's the value of ___?
 ```
+What's the value of ___?
 
 Ok, but what if something changes? Maybe I wake up one day and my favorite
 colour is now green. Or I suddenly have a growth spurt and put on a couple more
@@ -73,16 +71,16 @@ cms. That's completely OK! Variables are called "variables" because they can
 "vary" i.e. "change". They are not required to stay the same; in fact, they
 usually change.
 
-```
+```ruby
 fav_colour = 'purple'
 fav_colour = 'green'
 fav_colour = 'yellow'
-what's the value of fav_colour?
 ```
+What's the value of fav_colour?
 
 Nice! So now we know that variables hold values (or, if we think back to nouns, represent concepts) and those values can change. Now we'll try to mix it up a bit.
 
-```
+```ruby
 joe_height = 170
 sarah_height = 160
 nick_height = sarah_height
@@ -117,7 +115,7 @@ For serving a web page, the instructions might be:
 Basic types of values (integer, string, boolean)
 Integers are numbers with no decimal places. They can be zero or negative too.
 
-```
+```ruby
 joe_height = 170
 ```
 
@@ -126,13 +124,13 @@ to handle that. Usually you can get away with just integers though.)
 
 Strings are sequences of letters, numbers, punctuation marks or spaces, that are often used to represent text.
 
-```
+```ruby
 fav_colour = 'purple'
 ```
 
 There are only two boolean values: true and false. They are used in logic expressions like:
 
-```
+```ruby
 australian_citizen = false
 ```
 
@@ -140,7 +138,7 @@ australian_citizen = false
 
 If you've used a calculator, you know there are operations you can apply to numbers to calculate new values.
 
-```
+```ruby
 x = 3
 y = 5
 z = x*y
@@ -153,7 +151,7 @@ values you feed into it in this case are x and y.
 In programming, there are many operators you can apply to values to produce new
 values. Here are all the ones you'll want for integers:
 
-```
+```ruby
 z = x * y
 z = x / y
 z = x + y
@@ -164,7 +162,7 @@ z = x - y
 
 There are different operators that apply to strings, since "multiplying" them like numbers might not make sense.
 
-```
+```ruby
 greeting = "Hello"
 name = "Lucy"
 sentence = greeting + " " + name + "."
@@ -177,7 +175,7 @@ together. Here are a few examples. Instead of using mathematical symbols, they
 use names like "upcase" which is short for "convert to uppercase". upcase is
 the operator and sentence is the value that the operator is being applied to.
 
-```
+```ruby
 sentence.upcase
 sentence.downcase
 ```
@@ -188,7 +186,7 @@ Did you ever study logic at school? p implies q, p and ^q, etc. p and q are
 variables with values, and there are operators here too: "and" and "or" and
 "not".
 
-```
+```ruby
 p = false
 q = true
 r = p and q
@@ -202,13 +200,13 @@ cannot_use_medicare = not australian_citizen
 Arrays are simple rows of boxes for those occasions where you want to store
 more than one of the same type of thing.
 
-```
+```ruby
 names = ["Larry", "Curly", "Moe"]
 ```
 
 There are a bunch of operators that work on arrays. We won't go into all of them. Here're a few.
 
-```
+```ruby
 names.first
 names[1]
 names.delete("Larry")
@@ -219,7 +217,7 @@ sorted_names = names.sort
 
 Remember baking that cake? Sometimes you only want to do something on some condition.
 
-```
+```ruby
 if fan_forced
   temperature = 220
 else
@@ -236,7 +234,7 @@ Besides skipping statements sometimes, the other thing you will frequently want
 to do is repeat a bunch of statements over and over, usually until some
 condition becomes true.
 
-```
+```ruby
 lumpy = true
 while lumpy
   mix_ingredients
@@ -259,7 +257,7 @@ computer. Such subrecipes in programming are called "functions", "procedures",
 "routines" or "methods" depending on who you ask. "def" in the following
 example is short for "define".
 
-```
+```ruby
 def make_icing
   mix_icing_ingredients
   add_pink_colour
@@ -292,7 +290,7 @@ There is more we could do to reduce the repetition but we saved ourselves a bit 
 If we didn't want every cake to turn out pink, we could give the colour as a
 parameter to the make_icing function.
 
-```
+```ruby
 def make_icing(colour)
   mix_icing_ingredients
   add_food_dye(colour)
