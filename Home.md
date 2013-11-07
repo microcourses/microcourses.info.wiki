@@ -75,7 +75,7 @@
 ### Microcourses
 
 * [[House|House]] (C, stdout, format strings, loops)
-* [[ATM|ATM]]
+* [[ATM|AtmRb]]
 * [[Git Team Workflow|GitTeamWorkflow]]
 * [[Coins|Coins]]
 * Terminal colours (conditionals, loops)
