@@ -2,7 +2,7 @@
 
 wow. very flickr humour. such dork. wow. such new wiki. very help me.
 
-Background reading: http://joshuapaling.com/post/rails-camp-micro-courses
+<strong>Compulsory background reading: http://joshuapaling.com/post/rails-camp-micro-courses </strong>
 
 If you are a contributor:
 * Please contribute! I need topic requests mostly:
