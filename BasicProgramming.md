@@ -99,6 +99,8 @@ something you want it to do. Instead of baking a cake, however, it might be
 "send a web page to a web browser" or "send an email containing all the right
 content to the right person" or "draw the next frame of animation".
 
+Here is a brief method for making a cake:
+
 1. mix dry ingredients
 2. add wet ingredients
 3. mix until there are no lumps
@@ -110,9 +112,10 @@ For serving a web page, the instructions might be:
 1. look at the address (URL)
 2. look at the files on the web server's disk
 3. open the matching file
-4. send the content of the file back to the waiting web browser
+4. send the content of the file back to the waiting web browser with joy
 
-Basic types of values (integer, string, boolean)
+### Basic types of values (integer, string, boolean)
+
 Integers are numbers with no decimal places. They can be zero or negative too.
 
 ```ruby
