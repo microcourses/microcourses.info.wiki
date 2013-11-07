@@ -68,7 +68,7 @@
 * [[Git Team Workflow|GitTeamWorkflow]]
 * [[Coins|Coins]]
 * Terminal colours (conditionals, loops)
-* Roman numerals (problem solving, algorithms)
+* Roman numerals [[Ruby|RomanRb]] [[C|RomanC]] (problem solving, algorithms)
 * Coins (problem solving, algorithms, recursion)
 * Scramble letters inside each word of a paragraph (text manipulation)
 * Random pick up line generator (regular expressions)
