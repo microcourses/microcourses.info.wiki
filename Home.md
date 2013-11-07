@@ -107,6 +107,7 @@ Here is a one-page template:
 
 * Ruby
   * Constants (why do they exist, what do they do)
+  * Ruby 1.8, 1.9 & 2
   * Installing and finding gems
   * Making your own gem
   * Rake 101 (writing tasks, listing tasks, debugging tasks)
