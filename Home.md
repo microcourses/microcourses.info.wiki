@@ -84,12 +84,11 @@ If you are a Ruby Australia kinda person, move this repo there and invite me to 
 
 ### Microcourses
 
-Kinda in no particular order right now.
+Little exercises without a clear focus
 
 * [[House|House]] (C, stdout, format strings, loops, terminal, colourz)
 * Roman numerals [[Ruby|RomanRb]] [[C|RomanC]] (numbers, strings, problem solving, greedy algorithms)
 * [[ATM|AtmRb]] (numbers, functions, arrays+loops or recursion, backtracking)
-* [[Git Team Workflow|GitTeamWorkflow]]
 * [[Coins|Coins]] (numbers, functions, backtracking, sets/arrays, potentially recursion)
 * Scramble letters inside each word of a paragraph (text manipulation)
 * Random pick up line generator (regular expressions)
@@ -98,11 +97,15 @@ Kinda in no particular order right now.
 * Web scraping (real world data)
 * Letters and Numbers solver (hashes, b-trees, threads)
 * Conway's Game of Life (problem solving, data structures)
+* [[RubyWarrior]] - Coding Artificial Intelligence for Complete Beginners
+* Ruby Koans - Learning basic ruby syntax and cool features
+
+Topic driven learning
+
+* [[Git Team Workflow|GitTeamWorkflow]]
 * [[Git Basics|GitBasics]] (Why use a VCS? git init, staging, commiting, git gui's - install sourcetree)
 * [[Git Intermediate|GitIntermediate]] (branching, merging, resolving conflicts, rebasing, interactive rebasing)
 * [[Recursion]] (code, Fibonacci numbers, and other fun patterns)
-* [[RubyWarrior]] - Coding Artificial Intelligence for Complete Beginners
-* Ruby Koans - Learning basic ruby syntax and cool features
 * [[VariableScope]] (parameters, instance vars, local vars, class vars)
 * [[ProcBlocksLambdas]] - A beginners guide
 * [[RailsHelpers]] - Making your first Rails Helper
