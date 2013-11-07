@@ -52,6 +52,7 @@
   * REPL (IRB/Pry)
   * Sublime
   * Git
+  * Debuggers
   * Chrome dev tools
   * telnet
   * tcpdump / wireshark
