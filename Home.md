@@ -106,13 +106,13 @@ Here is a one-page template:
   * Namespaces and variable scopes
 
 * Ruby
-  * Constants (why do they exist, what do they do)
   * Ruby 1.8, 1.9 & 2
   * Installing and finding gems
   * Making your own gem
   * Rake 101 (writing tasks, listing tasks, debugging tasks)
 
 * Object-Oriented Programming
+  * Constants (why do they exist, what do they do)
   * Shifting requirements exercise
   * Good code = easy to change
   * Hard to change code vs easy to change code
