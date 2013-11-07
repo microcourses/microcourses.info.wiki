@@ -1,3 +1,11 @@
+### TODO
+
+* We need a bunch of topic requests from people.
+  * If you're shy of writing it or suggesting it for any reason, relate it to somebody nice and they'll add it here on your behalf.
+* I don't know, add more TODO items as you see fit.
+
+I'd like to get a few of these ready for RailsGirls in Nov so that we can entertain the more advanced attendees on the 2nd half of the 2nd day.
+
 ### Topics
 
 * [[Procedural Programming|BasicProgramming]]
