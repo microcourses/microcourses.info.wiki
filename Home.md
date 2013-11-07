@@ -74,12 +74,11 @@
 
 ### Microcourses
 
-* [[House|House]] (C, stdout, format strings, loops)
-* [[ATM|AtmRb]]
-* [[Git Team Workflow|GitTeamWorkflow]]
-* [[Coins|Coins]]
-* Terminal colours (conditionals, loops)
+* [[House|House]] (C, stdout, format strings, loops, terminal, colourz)
 * Roman numerals [[Ruby|RomanRb]] [[C|RomanC]] (problem solving, algorithms)
+* [[ATM|AtmRb]] (numbers, functions)
+* [[Git Team Workflow|GitTeamWorkflow]]
+* [[Coins|Coins]] (numbers, functions, backtracking, sets/arrays)
 * Coins (problem solving, algorithms, recursion)
 * Scramble letters inside each word of a paragraph (text manipulation)
 * Random pick up line generator (regular expressions)
