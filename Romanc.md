@@ -1,3 +1,5 @@
+Maybe redo this one with std::string cos I forgot how annoying C was.
+
 ```c
 #include <stdio.h>
 #include <string.h>
