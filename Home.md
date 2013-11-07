@@ -79,7 +79,16 @@ Here is a one-page template:
 +------------------------------------------------------------+
 ```
 
-### Topics
+### The Plan
+
+1. Create 3 polished prototype microcourses
+2. Deliver them to unwitting friends or family
+3. Write down feedback on the course delivered
+4. Write down ideas to improve the process of delivery, etc. (maybe we need a comment thread on each?)
+5. Implement improvements
+6. Pick another 3
+
+### Topics Brainstorming
 
 * [[Procedural Programming|BasicProgramming]]
   * Variables
