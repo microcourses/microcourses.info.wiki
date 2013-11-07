@@ -97,7 +97,7 @@ Here is a one-page template:
   * Namespaces and variable scopes
 
 * Ruby
-  * Constants
+  * Constants (why do they exist, what do they do)
   * Installing and finding gems
   * Making your own gem
   * RVM (what is it, why use it?, best practices)
