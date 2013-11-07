@@ -40,12 +40,11 @@
   - http://philip.greenspun.com/sql/
 
 * Development Practices
-  * Testing
-  * Refactoring
-  * Pairing
-  * Code review
-  * Rails
-  * Self learning
+  * Testing (RSpec, TestUnit)
+  * Refactoring (Red-Green-Refactor cycle, example refactorings, automatic refactoring theory)
+  * Pairing (theory and practice, TDD-oriented pairing exercise)
+  * Code review (Github pull request, patch gen/apply)
+  * Self learning (Ruby Weekly, JS Weekly, RSS feeds, MOOCs, online courses, etc.)
 
 * Tools
   * Command line
@@ -53,6 +52,8 @@
   * REPL (IRB/Pry)
   * Sublime
   * Git
+  * Google
+  * Finding documentation (ruby-doc.org apidock.com Dash ri etc)
   * Debuggers
   * Chrome dev tools
   * telnet
