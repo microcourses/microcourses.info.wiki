@@ -61,6 +61,13 @@
 
 * Web Development
   * HTTP
+  * REST
+  * CRUD
+  * Ajax
+  * HAML
+  * OOCSS/SMACSS
+  * SASS
+  * LiveReload
 
 ### Microcourses
 
