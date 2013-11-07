@@ -1,13 +1,21 @@
-### Intro
+### Welcommeeee!!!111one (now you know how to say hello in netspeak)
 
-* wow. such new wiki. such empty. very help me.
-* Background reading: http://joshuapaling.com/post/rails-camp-micro-courses
-* Please contribute your suggestions!
+wow. very flickr humour. such dork. wow. such new wiki. very help me.
+
+Background reading: http://joshuapaling.com/post/rails-camp-micro-courses
+
+If you are a contributor:
+* Please contribute! I need topic requests mostly:
+  * Ideas that you find confusing. Things nobody ever explained to you. Every single acronym, for example.
   * If you're shy of writing it or suggesting it for any reason, relate it to somebody nice and they'll add it here on your behalf.
   * Pick something very focused that you think could be taught in 1-2 hours.
-* I'd like to get a few of these ready for RailsGirls in Nov so that we can entertain the more advanced attendees on the 2nd half of the 2nd day.
-* Try this wicked move if you don't like being online to work on this: `git clone git@github.com:puyo/microcourses.wiki`
-* If you are a Ruby Australia kinda person, move this repo there and invite me to contribute to it. You know. If you want. - @puyo
+* I also need microcourse write ups. I don't know, just wing it then we'll iterate. Let's capitalise on some verticals and hero some champions.
+
+As a stretch goal, I'd like to get a few of these ready for RailsGirls in Nov so that we can entertain the more advanced attendees on the 2nd half of the 2nd day.
+
+Try this wicked move if you don't like being online to work on this: `git clone git@github.com:puyo/microcourses.wiki`
+
+If you are a Ruby Australia kinda person, move this repo there and invite me to contribute to it. You know. If you want. - @puyo
 
 ### Topics
 
