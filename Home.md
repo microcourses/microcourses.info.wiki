@@ -84,6 +84,8 @@ If you are a Ruby Australia kinda person, move this repo there and invite me to 
 
 ### Microcourses
 
+Kinda in no particular order right now.
+
 * [[House|House]] (C, stdout, format strings, loops, terminal, colourz)
 * Roman numerals [[Ruby|RomanRb]] [[C|RomanC]] (numbers, strings, problem solving, greedy algorithms)
 * [[ATM|AtmRb]] (numbers, functions, arrays+loops or recursion, backtracking)
@@ -96,3 +98,16 @@ If you are a Ruby Australia kinda person, move this repo there and invite me to 
 * Web scraping (real world data)
 * Letters and Numbers solver (hashes, b-trees, threads)
 * Conway's Game of Life (problem solving, data structures)
+* [[Git Basics|GitBasics]] (Why use a VCS? git init, staging, commiting, git gui's - install sourcetree)
+* [[Git Intermediate|GitIntermediate]] (branching, merging, resolving conflicts, rebasing, interactive rebasing)
+* [[Recursion]] (code, Fibonacci numbers, and other fun patterns)
+* [[RubyWarrior]] - Coding Artificial Intelligence for Complete Beginners
+* Ruby Koans - Learning basic ruby syntax and cool features
+* [[VariableScope]] (parameters, instance vars, local vars, class vars)
+* [[ProcBlocksLambdas]] - A beginners guide
+* [[RailsHelpers]] - Making your first Rails Helper
+* [[InstallFest/RailsGirls Blog Categories|RailsBlogCategories]] - adding categories to posts
+* [[RubySyntacticSugar]] (examples of common shortcuts, and what's really going on)
+* [[RailsMigrations]] - Introduction to Rails Migrations (why they're needed, how they work, why they're timestamped, rake related tasks, how the databse knows what migration it's up to, etc)
+
+A kind of special case MicroCourse might just be "1 hour of one-on-one mentoring / pair programming with whatever you're working on". So, it's just a formal opportunity for a newbie to pair up. You'd have to be careful with this option, because I think a lot of people would choose it thinking it's best for them, when in fact a more structured basic course would be better. Maybe only offer this option in the afternoons, not the mornings, or something like that.
