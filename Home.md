@@ -1,18 +1,18 @@
 ## Topics
 
-* Procedural programming
-  * Basic data structures * strings, numbers, arrays, maps
+* [[Procedural Programming|BasicProgramming]]
   * Variables
-  * REPL
-  * Operators, order of operations
-  * Procedural programming concepts
-  * Conditionals
-  * Loops
-  * Functions
-  * Call stack
-  * Debuggers, stepping through code
-  * Recursion
-  * Scopes and namespaces
+  * Procedural execution
+  * Basic types of values (integer, string, boolean)
+  * Arithmetic (integers)
+  * String manipulation (strings)
+  * Logic (booleans)
+  * Groups of values (arrays)
+  * Conditional statements (if)
+  * Repeated statements (loops)
+  * Re-using sets of statements (functions)
+  * Varying re-used sets of statements (parameters)
+  * Advanced kinds of values
 
 * Object-Oriented Programming
   * Shifting requirements exercise
@@ -25,7 +25,10 @@
   * Redo a previous exercise in OOP
   * Another shifting requirements exercise * any better?
 
-* Practices
+* Relational Databases
+  * (TODO: copy that web site Gabe likes)
+
+* Development Practices
   * Testing
   * Refactoring
   * Pairing
@@ -33,19 +36,19 @@
   * Rails
   * Self learning
 
-* Web development
-  * HTTP
-
 * Tools
   * Command line
-  * Git
-  * Bash
-  * IRB/Pry
+  * REPL (IRB/Pry)
   * Sublime
-  * Vim
+  * Git
   * Chrome dev tools
   * telnet
   * tcpdump / wireshark
+  * Bash
+  * Vim
+
+* Web Development
+  * HTTP
 
 ## Microcourses
 
