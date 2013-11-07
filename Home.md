@@ -33,7 +33,7 @@
   * Naming
   * Coupling, cohesion, ABC, metrics
   * Redo a previous exercise in OOP
-  * Another shifting requirements exercise * any better?
+  * A shifting requirements exercise in OOP
 
 * Relational Databases
   * (TODO: copy that web site Gabe likes)
