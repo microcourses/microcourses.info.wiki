@@ -84,6 +84,6 @@
 * Scramble letters inside each word of a paragraph (text manipulation)
 * Random pick up line generator (regular expressions)
 * Gosu snowflake (graphics)
-* Maze solving (mouse and cheese)
+* Maze solving (mice, cheese)
 * Web scraping (real world data)
 * Letters and Numbers solver (hashes, b-trees, threads)
