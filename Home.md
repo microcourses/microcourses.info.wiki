@@ -37,7 +37,7 @@
   * A shifting requirements exercise in OOP
 
 * Relational Databases
-  * (TODO: copy that web site Gabe likes)
+  * (TODO: steal everything here: http://philip.greenspun.com/sql/)
 
 * Development Practices
   * Testing
