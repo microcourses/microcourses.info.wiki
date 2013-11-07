@@ -84,7 +84,7 @@ If you are a Ruby Australia kinda person, move this repo there and invite me to 
 
 ### Microcourses
 
-Little exercises without a clear focus
+Little exercises without a clear focus. I guess we should find each of these a focused topic for which it is a reasonably apt exercise.
 
 * [[House|House]] (C, stdout, format strings, loops, terminal, colourz)
 * Roman numerals [[Ruby|RomanRb]] [[C|RomanC]] (numbers, strings, problem solving, greedy algorithms)
