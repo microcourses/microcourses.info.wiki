@@ -63,6 +63,7 @@
 
 ### Microcourses
 
+* [[House|House]] (C, stdout, format strings, loops)
 * [[ATM|ATM]]
 * [[Git Team Workflow|GitTeamWorkflow]]
 * [[Coins|Coins]]
