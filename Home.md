@@ -1,5 +1,6 @@
 ### Intro
 
+* wow. such new wiki. such empty. very help me.
 * Please contribute your suggestions!
   * If you're shy of writing it or suggesting it for any reason, relate it to somebody nice and they'll add it here on your behalf.
   * Pick something very focused that you think could be taught in 1-2 hours.
