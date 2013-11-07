@@ -1,6 +1,6 @@
 ### Welcommeeee!!!111one (now you know how to say hello in netspeak)
 
-wow. very flickr humour. such dork. wow. such new wiki. very help me.
+wow. very flickr humour. such dork. wow. so new wiki. very help me.
 
 <strong>Compulsory background reading: http://joshuapaling.com/post/rails-camp-micro-courses </strong>
 
@@ -28,7 +28,6 @@ If you are a contributor:
 If it's impossible in one A4 page, maybe it should be broken up. Or maybe these things will inherently require two A4 pages. We'll see.
 
 Here is a one-page template:
-
 
 ```
 +------------------------------------------------------------+
@@ -95,7 +94,14 @@ Here is a one-page template:
   * Re-using sets of statements (functions)
   * Varying re-used sets of statements (parameters)
   * Advanced kinds of values
-  * Namespaces and scopes
+  * Namespaces and variable scopes
+
+* Ruby
+  * Constants
+  * Installing and finding gems
+  * Making your own gem
+  * RVM (what is it, why use it?, best practices)
+  * Rake 101 (writing tasks, listing tasks, debugging tasks)
 
 * Object-Oriented Programming
   * Shifting requirements exercise
@@ -126,9 +132,10 @@ Here is a one-page template:
   * REPL (IRB/Pry)
   * Sublime
   * Git
-  * Google
+  * Google (how to think of good ways to google a problem)
   * Finding documentation (ruby-doc.org apidock.com Dash ri etc)
-  * Debuggers
+  * Debuggers (gdb, debugger, jazz_hands/pry-debugger)
+  * Dependency build tools (make, rake)
   * Chrome dev tools
   * telnet
   * tcpdump / wireshark
@@ -144,6 +151,10 @@ Here is a one-page template:
   * OOCSS/SMACSS (Static HTML)
   * SASS (Rails)
   * LiveReload (Rails / LiveReload.app / Middleman)
+
+* Rails
+  * Associations
+  * How to read the log, how to write to the log
 
 ### Microcourses - I dunno, this is really just a list of content that needs arranging
 
