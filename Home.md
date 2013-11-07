@@ -78,11 +78,11 @@
 * Roman numerals [[Ruby|RomanRb]] [[C|RomanC]] (problem solving, algorithms)
 * [[ATM|AtmRb]] (numbers, functions)
 * [[Git Team Workflow|GitTeamWorkflow]]
-* [[Coins|Coins]] (numbers, functions, backtracking, sets/arrays)
-* Coins (problem solving, algorithms, recursion)
+* [[Coins|Coins]] (numbers, functions, backtracking, sets/arrays, potentially recursion)
 * Scramble letters inside each word of a paragraph (text manipulation)
 * Random pick up line generator (regular expressions)
 * Gosu snowflake (graphics)
 * Maze solving (mice, cheese)
 * Web scraping (real world data)
 * Letters and Numbers solver (hashes, b-trees, threads)
+* Conway's Game of Life (problem solving, data structures)
