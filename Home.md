@@ -46,6 +46,8 @@
   * Pairing (theory and practice, TDD-oriented pairing exercise)
   * Code review (Github pull request, patch gen/apply)
   * Self learning (Ruby Weekly, JS Weekly, RSS feeds, MOOCs, online courses, etc.)
+  * Agile project management
+  * Continuous Integration
 
 * Tools
   * Command line
@@ -63,14 +65,14 @@
   * Vim
 
 * Web Development
-  * HTTP
-  * REST
-  * CRUD
-  * Ajax
-  * HAML
-  * OOCSS/SMACSS
-  * SASS
-  * LiveReload
+  * HTTP (telnet)
+  * REST (Rails)
+  * CRUD (Rails)
+  * Ajax (Rails, jQuery)
+  * HAML (Rails)
+  * OOCSS/SMACSS (Static HTML)
+  * SASS (Rails)
+  * LiveReload (Rails / LiveReload.app / Middleman)
 
 ### Microcourses
 
