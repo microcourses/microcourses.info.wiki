@@ -84,7 +84,7 @@ Here is a one-page template:
 1. Create 3 polished prototype microcourses
 2. Deliver them to unwitting friends or family
 3. Write down feedback on the course delivered
-4. Write down ideas to improve the process of delivery, etc. (maybe we need a comment thread on each?)
+4. Write down ideas to improve the process of delivery, etc. (maybe we need a comment thread on each? maybe it'd be cool if there were a place to keep people's solutions so we could analyse them for obvious points of confusion)
 5. Implement improvements
 6. Pick another 3
 
