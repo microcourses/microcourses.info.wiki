@@ -1,4 +1,4 @@
-## Topics
+### Topics
 
 * [[Procedural Programming|BasicProgramming]]
   * Variables
@@ -50,7 +50,7 @@
 * Web Development
   * HTTP
 
-## Microcourses
+### Microcourses
 
 * [[ATM|ATM]]
 * [[Git Team Workflow|GitTeamWorkflow]]
