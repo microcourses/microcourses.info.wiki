@@ -22,7 +22,7 @@
   * Re-using sets of statements (functions)
   * Varying re-used sets of statements (parameters)
   * Advanced kinds of values
-  * Namespaces
+  * Namespaces and scopes
 
 * Object-Oriented Programming
   * Shifting requirements exercise
