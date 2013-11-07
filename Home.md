@@ -94,7 +94,7 @@ If it's impossible in one A4 page, maybe it should be broken up.
   * SASS (Rails)
   * LiveReload (Rails / LiveReload.app / Middleman)
 
-### Microcourses
+### Microcourses - I dunno, this is really just a list of content that needs arranging
 
 Little exercises without a clear focus. I guess we should find each of these a focused topic for which it is a reasonably apt exercise.
 
