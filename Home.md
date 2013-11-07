@@ -10,12 +10,9 @@ If you are a contributor:
   * If you're shy of writing it or suggesting it for any reason, relate it to somebody nice and they'll add it here on your behalf. If all else fails, twitzel me at https://twitter.com/gregmcintyre
   * Pick something very focused that you think could be taught in 1-2 hours.
 * I also need microcourse write ups. I don't know, just wing it then we'll iterate. Let's capitalise on some verticals and hero some champions.
-
-As a stretch goal, I'd like to get a few of these ready for RailsGirls in Nov so that we can entertain the more advanced attendees on the 2nd half of the 2nd day.
-
-Try this wicked move if you don't like being online to work on this: `git clone git@github.com:puyo/microcourses.wiki`
-
-If you are a Ruby Australia kinda person, move this repo there and invite me to contribute to it. You know. If you want. - https://github.com/puyo/
+* As a stretch goal, I'd like to get a few of these ready for RailsGirls in Nov so that we can entertain the more advanced attendees on the 2nd half of the 2nd day.
+* Try this wicked move if you don't like being online to work on this: `git clone git@github.com:puyo/microcourses.wiki`
+* If you are a Ruby Australia kinda person, move this repo there and invite me to contribute to it. You know. If you want. - https://github.com/puyo/
 
 ### The Rules of the Game
 
