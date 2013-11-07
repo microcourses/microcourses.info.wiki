@@ -37,7 +37,7 @@
   * A shifting requirements exercise in OOP
 
 * Relational Databases
-  * (TODO: steal everything here: http://philip.greenspun.com/sql/)
+  - http://philip.greenspun.com/sql/
 
 * Development Practices
   * Testing
@@ -49,6 +49,7 @@
 
 * Tools
   * Command line
+    - http://blog.eclairereese.com/post/63558434433/terminal-is-not-a-dark-abyss
   * REPL (IRB/Pry)
   * Sublime
   * Git
