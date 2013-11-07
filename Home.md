@@ -16,7 +16,7 @@ If you are a contributor:
 
 ### The Rules of the Game
 
-* One A4 page limit
+* One A4 page limit (browser print preview?)
 * Teach a single concept or topic
 * Title it with the concept or topic
 * I suggest roughly 25% diagrams, 25% explanations, 50% code for an exercise
@@ -25,9 +25,9 @@ If you are a contributor:
 * Include a one sentence challenge at the end for "extra credit". e.g. "Update your ATM code to support 24 dollar notes."
 * Don't feel the need to include the real answer - the focus is on concepts and methods, not answers
 
-If it's impossible in one A4 page, maybe it should be broken up.
+If it's impossible in one A4 page, maybe it should be broken up. Or maybe these things will inherently require two A4 pages. We'll see.
 
-So here is a template:
+Here is a one-page template:
 
 
 ```
