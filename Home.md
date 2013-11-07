@@ -86,3 +86,4 @@
 * Gosu snowflake (graphics)
 * Maze solving (mouse and cheese)
 * Web scraping (real world data)
+* Letters and Numbers solver (hashes, b-trees, threads)
