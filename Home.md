@@ -7,7 +7,7 @@ Background reading: http://joshuapaling.com/post/rails-camp-micro-courses
 If you are a contributor:
 * Please contribute! I need topic requests mostly:
   * Ideas that you find confusing. Things nobody ever explained to you. Every single acronym, for example.
-  * If you're shy of writing it or suggesting it for any reason, relate it to somebody nice and they'll add it here on your behalf.
+  * If you're shy of writing it or suggesting it for any reason, relate it to somebody nice and they'll add it here on your behalf. If all else fails, twitzel me at https://twitter.com/gregmcintyre
   * Pick something very focused that you think could be taught in 1-2 hours.
 * I also need microcourse write ups. I don't know, just wing it then we'll iterate. Let's capitalise on some verticals and hero some champions.
 
