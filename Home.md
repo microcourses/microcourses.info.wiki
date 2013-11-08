@@ -18,7 +18,8 @@ If you are a contributor:
 
 * One A4 page limit (browser print preview?)
 * Teach a single concept or topic
-* Title it with the concept or topic
+* The title should be a statement of what the person will know or be able to do at the end
+  * This serves as a checkpoint - if the person already can do that thing, they can skip this module
 * I suggest roughly 25% diagrams, 25% explanations, 50% code for an exercise
 * Aim for the exercise to take 1-2 hours
 * List required tools at the top
