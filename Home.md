@@ -157,6 +157,7 @@ Here is a one-page template:
   * tcpdump / wireshark
   * Bash
   * Vim
+  * Putting it all together - using tools in a workflow
 
 * Web Development
   * HTTP (telnet)
