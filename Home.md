@@ -16,69 +16,13 @@ If you are a contributor:
 
 ### The Rules of the Game
 
-* One A4 page limit (browser print preview?)
-* Teach a single concept or topic
-* The title should be a statement of what the person will know or be able to do at the end
-  * This serves as a checkpoint - if the person already can do that thing, they can skip this module
-* I suggest roughly 25% diagrams, 25% explanations, 50% code for an exercise
-* Aim for the exercise to take 1-2 hours
+* A single concept or topic
+* 1-2 hours of mentoring
+* The title is be a statement of what the person will know or be able to do at the end. This serves as a checkpoint - if the person already can do that thing, they can skip this module.
+* Roughly 25% diagrams, 25% explanations, 50% code for an exercise
 * List required tools at the top
 * Include a one sentence challenge at the end for "extra credit". e.g. "Update your ATM code to support 24 dollar notes."
-* Don't feel the need to include the real answer - the focus is on concepts and methods, not answers
-
-If it's impossible in one A4 page, maybe it should be broken up. Or maybe these things will inherently require two A4 pages. We'll see.
-
-Here is a one-page template:
-
-```
-+------------------------------------------------------------+
-|                                                            |
-| TITLE                                                      |
-|                                                            |
-| ABSTRACT / STATEMENT OF PROBLEM THIS SOLVES / CONTEXT      |
-|                                                            |
-| Duration: X hours                                          |
-| Tools: A, B, C                                             |
-|                                                            |
-| Explanation paragraph 1.                                   |
-| Explanation paragraph 1.                                   |
-|                                                            |
-|    +--------------------------------------------------+    |
-|    |                                                  |    |
-|    |  Cool diagram                                    |    |
-|    |                                                  |    |
-|    |                                                  |    |
-|    +--------------------------------------------------+    |
-|                                                            |
-| Explanation paragraph 2.                                   |
-| Explanation paragraph 2.                                   |
-|                                                            |
-| Exercise                                                   |
-|                                                            |
-|    +--------------------------------------------------+    |
-|    |                                                  |    |
-|    |  Exercise sample code                            |    |
-|    |                                                  |    |
-|    |                                                  |    |
-|    |                                                  |    |
-|    |                                                  |    |
-|    |                                                  |    |
-|    |                                                  |    |
-|    |                                                  |    |
-|    |                                                  |    |
-|    |                                                  |    |
-|    |                                                  |    |
-|    |                                                  |    |
-|    |                                                  |    |
-|    |                                                  |    |
-|    |                                                  |    |
-|    |                                                  |    |
-|    +--------------------------------------------------+    |
-|                                                            |
-| Extra Credit: ONE SENTENCE CHALLENGE FOR SMARTY PANTSES    |
-|                                                            |
-+------------------------------------------------------------+
-```
+* Don't feel the need to include the real answer - the focus is on concepts and methods and information for the *mentor*, not answers
 
 ### The Plan
 
