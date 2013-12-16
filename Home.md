@@ -35,6 +35,8 @@ If you are a contributor:
 
 ### Topics Brainstorming
 
+![Rails is hard](https://dgosxlrnzhofi.cloudfront.net/custom_page_images/production/64/page_images/Rails_Competencies.png)
+
 * [[Procedural Programming|BasicProgramming]]
   * Variables
   * Procedural execution
